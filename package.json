@@ -1,0 +1,13 @@
+{
+  "name": "cookieparse-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Parse Set-Cookie headers into a table of flags and expiry.",
+  "author": "Jakub Kaminski",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cookies.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/cookies.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
